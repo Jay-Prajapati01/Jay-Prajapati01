@@ -36,30 +36,30 @@
   <text x="32" y="88" font-size="11" fill="#0E7490" font-weight="700" letter-spacing="2">BY BYTE COUNT · EXCLUDING HTML &amp; CSS</text>
   <line x1="32" y1="96" x2="463" y2="96" stroke="#1E293B" stroke-width="1"/>
   <rect x="32" y="110" width="431" height="10" rx="5" fill="#334155"/>
-  <rect x="32.00" y="110" width="290.06" height="10" rx="5" fill="#3178C6"/>
-  <rect x="322.06" y="110" width="64.65" height="10" rx="0" fill="#3572A5"/>
-  <rect x="386.71" y="110" width="26.72" height="10" rx="0" fill="#F7DF1E"/>
-  <rect x="413.43" y="110" width="15.52" height="10" rx="0" fill="#DA5B0B"/>
-  <rect x="428.95" y="110" width="11.21" height="10" rx="0" fill="#DEA584"/>
-  <rect x="440.16" y="110" width="8.62" height="10" rx="0" fill="#A97BFF"/>
+  <rect x="32.00" y="110" width="302.13" height="10" rx="5" fill="#3178C6"/>
+  <rect x="334.13" y="110" width="49.57" height="10" rx="0" fill="#3572A5"/>
+  <rect x="383.70" y="110" width="29.74" height="10" rx="0" fill="#F7DF1E"/>
+  <rect x="413.43" y="110" width="17.24" height="10" rx="0" fill="#DA5B0B"/>
+  <rect x="430.67" y="110" width="12.93" height="10" rx="0" fill="#DEA584"/>
+  <rect x="443.60" y="110" width="4.74" height="10" rx="0" fill="#A97BFF"/>
   <rect x="32" y="142" width="10" height="10" rx="2" fill="#3178C6"/>
   <text x="50" y="150" font-size="13" fill="#F1F5F9">TypeScript</text>
-  <text x="50" y="166" font-size="12" fill="#64748B">67.3%</text>
+  <text x="50" y="166" font-size="12" fill="#64748B">70.1%</text>
   <rect x="247" y="142" width="10" height="10" rx="2" fill="#3572A5"/>
   <text x="265" y="150" font-size="13" fill="#F1F5F9">Python</text>
-  <text x="265" y="166" font-size="12" fill="#64748B">15.0%</text>
+  <text x="265" y="166" font-size="12" fill="#64748B">11.5%</text>
   <rect x="32" y="178" width="10" height="10" rx="2" fill="#F7DF1E"/>
   <text x="50" y="186" font-size="13" fill="#F1F5F9">JavaScript</text>
-  <text x="50" y="202" font-size="12" fill="#64748B">6.2%</text>
+  <text x="50" y="202" font-size="12" fill="#64748B">6.9%</text>
   <rect x="247" y="178" width="10" height="10" rx="2" fill="#DA5B0B"/>
   <text x="265" y="186" font-size="13" fill="#F1F5F9">Jupyter Notebook</text>
-  <text x="265" y="202" font-size="12" fill="#64748B">3.6%</text>
+  <text x="265" y="202" font-size="12" fill="#64748B">4.0%</text>
   <rect x="32" y="214" width="10" height="10" rx="2" fill="#DEA584"/>
   <text x="50" y="222" font-size="13" fill="#F1F5F9">Rust</text>
-  <text x="50" y="238" font-size="12" fill="#64748B">2.6%</text>
+  <text x="50" y="238" font-size="12" fill="#64748B">3.0%</text>
   <rect x="247" y="214" width="10" height="10" rx="2" fill="#A97BFF"/>
   <text x="265" y="222" font-size="13" fill="#F1F5F9">Kotlin</text>
-  <text x="265" y="238" font-size="12" fill="#64748B">2.0%</text>
+  <text x="265" y="238" font-size="12" fill="#64748B">1.1%</text>
   <line x1="0" y1="492" x2="495" y2="492" stroke="#1E293B" stroke-width="1"/>
   <text x="247.5" y="514" text-anchor="middle" font-size="11" fill="#475569" letter-spacing="0.5">Updated 2026-11-29 · jay-prajapati01 · github-actions</text>
 </svg>
